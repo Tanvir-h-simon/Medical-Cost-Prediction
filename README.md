@@ -56,12 +56,16 @@ Every linear model (including regularized ones) hits a ceiling around **Test R²
 | # | Model | Test R² | MAE ($) | MAE % | Notes |
 |---|---|---:|---:|---:|---|
 | 1 | Linear Regression | ~0.87 | ~4,188 | ~29% | Baseline |
-| 2 | Polynomial Regression | ~0.87 | ~3,082 | ~21% | Added age², smoker×age |
+| 2 | Polynomial Regression | ~0.87 | ~3,082 | ~21% | Added age² |
 | 3 | Ridge Regression (L2) | ~0.87 | ~3,082 | ~21% | Regularization |
 | 4 | Lasso Regression (L1) | ~0.87 | ~3,082 | ~21% | Feature selection |
 | 5 | Elastic Net (L1 + L2) | ~0.87 | ~3,082 | ~21% | Ridge + Lasso combined |
 | 6 | Decision Tree | ~0.86 | ~2,097 | ~14% | First structural breakthrough |
-| 7 | Random Forest | — | — | — | Ensemble of trees |
+| 7 | Random Forest | ~0.88 | ~1,960 | ~13% | Ensemble average. Generalizes the tree splits. |
+
+## Best Performing Model: 
+
+<img width="1589" height="592" alt="image" src="https://github.com/user-attachments/assets/6de5c59a-66d9-4233-9951-5afbdf76f156" />
 
 ---
 
@@ -124,9 +128,8 @@ medical-cost/
 
 - Python 3
 - pandas, numpy
+- matplotlib, seaborn
 - scikit-learn
-- matplotlib
-
 ---
 
 *This project is built for learning, not production. The focus is on understanding model behaviour, not optimizing a deployment pipeline.*
