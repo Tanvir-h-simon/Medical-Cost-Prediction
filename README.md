@@ -63,6 +63,8 @@ Every linear model (including regularized ones) hits a ceiling around **Test R²
 | 6 | Decision Tree | ~0.86 | ~2,097 | ~14% | First structural breakthrough |
 | 7 | Random Forest | ~0.88 | ~1,960 | ~13% | Ensemble average. Generalizes the tree splits. |
 
+---
+
 ## Best Performing Model: 
 
 <img width="1589" height="592" alt="image" src="https://github.com/user-attachments/assets/6de5c59a-66d9-4233-9951-5afbdf76f156" />
