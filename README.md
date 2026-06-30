@@ -42,8 +42,8 @@ Each model in this notebook is accompanied by a plain-English explanation of wha
 The dataset has a **three-band structure** that drives everything:
 
 ```
-Band 1: Non-smokers           → low, predictable costs
-Band 2: Smokers with BMI ≤ 30 → medium-high costs
+Band 1: Non-smokers            → low, predictable costs
+Band 2: Smokers with BMI ≤ 30  → medium-high costs
 Band 3: Smokers with BMI > 30  → very high costs, steep age slope
 ```
 
