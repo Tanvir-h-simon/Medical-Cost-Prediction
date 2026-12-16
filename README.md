@@ -155,6 +155,12 @@ One test set of 268 patients is too small to choose between close models, so eve
 - The gap between linear and tree models (about $850 MAE) is much larger than the standard deviations, so it is real.
 - Random Forest and Gradient Boosting are tied (same R², $22 apart in MAE). I chose **Random Forest**: lowest MAE and simpler to explain.
 
+### Random Forest solves the three-band problem
+
+The same test patients, coloured by band as in the plot at the top. Linear Regression spreads the smoker bands (orange and red) far from the diagonal, over-predicting some by more than $30,000. Random Forest puts all three bands close to the line. The points still far below it are mostly non-smokers with unusually high bills (see the error analysis).
+
+![Actual vs predicted, Linear Regression vs Random Forest](outputs/actual_vs_predicted.png)
+
 ### Why R² (log) barely moves while MAE drops
 
 On the test set, R² on `log(charges)` only goes from 0.871 (Linear) to 0.878 (Random Forest), while MAE drops from $3,024 to $1,961.
